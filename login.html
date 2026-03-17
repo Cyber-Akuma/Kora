@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="login.css">
+    <link rel="icon" href="image/icono_kora.png" type="image/png">
+
+    <title>Kora</title>
+</head>
+<body>
+    <header id="encabezado">
+        <img id="logoGrande" src="image/logo_kora.png" alt="Logo Kora">
+    </header>    
+    <div id="main">
+        <div class="log-reg" id="logear">
+            <h1>Iniciar sesión</h1>
+            <p>Nombre de usuario</p>
+            <input type="text" id="nombreL">
+            <p>Contraseña</p>
+            <input type="password" id="contraL">
+            <p id="errorRegUno"></p>
+            <div>
+                <button onclick="iniciarSesion()">Iniciar sesión</button>
+            </div>
+            <div>
+                <p class="enlaceCambio" onclick="mostrarRegistro()">¿No tienes cuenta? Registrarse</p>
+            </div>
+        </div>
+        <div class="log-reg" id="registrar">
+            <h1>Registrarse</h1>
+            <p>Nombre de usuario</p>
+            <input type="text" id="nombreR">
+            <p>Contraseña</p>
+            <input type="password" id="contraR">
+            <p>Confirmar contraseña</p>
+            <input type="password" id="contraRdos">
+            <p id="errorReg"></p>
+            <div>
+                <button onclick="registrarCuenta()">Registrarse</button>
+            </div>
+            <div>
+                <p class="enlaceCambio" onclick="mostrarInicio()">¿Ya tienes cuenta? Iniciar sesión</p>
+            </div>
+        </div>
+        <div class="log-reg" id="datosSesion">
+            <h1>Personalizacion</h1>
+            <p>Color de fondo</p>
+            <input type="color" id="colorFondo" value="#1a1a2e">
+            <p>Tipo de letra</p>
+            <div class="contenedorFuente">
+                <label>
+                    <input type="radio" name="fuente" value="sans"> Sans
+                </label>
+                <label>
+                    <input type="radio" name="fuente" value="serif"> Serif
+                </label>
+                <label>
+                    <input type="radio" name="fuente" value="mono"> Mono
+                </label>
+            </div>
+            <p>Tamaño de letra</p>
+            <input type="number" id="inputNumero">
+            <div>
+                <button id="botonPrede">Predeterminada</button>
+                <button id="botonGuar">Guardar seleccion</button>
+            </div>
+        </div>
+    </div>
+    <script src="login.js"></script>
+</body>
+</html>

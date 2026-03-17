@@ -1,0 +1,143 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: #1a1a2e;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+#encabezado{
+    padding-top: 10px;
+    padding-left: 15px;
+    background-color: #16213e;
+    text-align: center;
+}
+
+#logoGrande{
+    width: 180px;
+}
+
+#main {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 40px;
+    margin-top: 40px;
+}
+
+.log-reg{
+    width: 400px;
+    min-height: 450px;
+    background-color: #16213e;
+    text-align: center;
+    padding: 40px 30px;
+    border-radius: 20px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.3);
+    transition: transform .3s ease, box-shadow .3s ease;
+}
+
+.log-reg:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 0 30px rgba(233, 69, 96, 0.4);
+}
+
+#logear{
+
+}
+#registrar{
+    display: none;
+    height: auto;
+}
+
+.log-reg h1{
+    margin-bottom: 10px;
+    color: #ffffff;
+    font-size: 35px;
+    letter-spacing: 1px;
+}
+
+.log-reg p{
+    margin-top: 20px;
+    color: #b8b8b8;
+    font-size: 18px;
+}
+
+.log-reg input{
+    background-color: #0f0f1e;
+    border: 1px solid #333;
+    padding: 10px;
+    border-radius: 10px;
+    height: 45px;
+    width: 270px;
+    color: #fff;
+    font-size: 17px;
+    text-align: center;
+    margin-top: 5px;
+    transition: border .2s, background .2s;
+}
+
+.log-reg input:focus{
+    outline: none;
+    border-color: #e94560;
+    background-color: #14142b;
+}
+
+.log-reg button{
+    margin-top: 25px;
+    background-color: #e94560;
+    color: #ffffff;
+    height: 60px;
+    width: 220px;
+    font-size: 20px;
+    border: none;
+    border-radius: 15px;
+    cursor: pointer;
+    transition: background .2s, transform .2s;
+}
+
+.log-reg button:hover{
+    background-color: #ff5d76;
+    transform: scale(1.03);
+}
+
+.enlaceCambio:hover{
+    color: #ff5d76;
+}
+
+#errorReg{
+    color:#e94560; 
+    margin-top:15px; 
+    font-size:16px;
+}
+
+#datosSesion{
+    display: none;
+    width: 600px;
+}
+
+.contenedorFuente{
+    display: flex;
+    justify-content: center;
+    display: flex;
+    gap: 50px;            
+    align-items: center;
+    font-size: 14px;      
+    margin-top: 20px;
+}
+
+.contenedorFuente input{
+    width: 16px; 
+    height: 16px;
+    margin-right: 10px;
+}
+
+.contenedorFuente label {
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    user-select: none;
+    color: white;
+}
